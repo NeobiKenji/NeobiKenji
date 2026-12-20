@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 🔭 I’m currently studying on **Binus University**
 🌱 I’m currently learning [Python](https://www.python.org/) Numpy
-😄😄😄
+😄😄
