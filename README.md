@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there! I'm Neobi Kenji 👋
 
 <!--
 **NeobiKenji/NeobiKenji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🔭 I’m currently studying on **Binus University**
+🌱 I’m currently learning [Python](https://www.python.org/) Numpy
+😄😄😄
